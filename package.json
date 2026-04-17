@@ -1,0 +1,25 @@
+{
+  "name": "@asyncbase/cli",
+  "version": "0.0.1",
+  "description": "AsyncBase CLI — init, send, tail, dlq, queues",
+  "license": "MIT",
+  "type": "module",
+  "bin": {
+    "asyncbase": "./src/index.ts"
+  },
+  "main": "./src/index.ts",
+  "scripts": {
+    "dev": "bun --env-file=../../.env run src/index.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@asyncbase/sdk": "workspace:*"
+  },
+  "devDependencies": {
+    "typescript": "^5.7.2"
+  },
+  "keywords": ["asyncbase", "queue", "cli"],
+  "engines": {
+    "node": ">=18"
+  }
+}
